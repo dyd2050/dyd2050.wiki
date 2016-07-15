@@ -6,4 +6,4 @@
 
 请选择你的语言：
 
-[中文](https://bitbucket.org/dyd2050/2050/wiki/%E4%B8%AD%E6%96%87/%E4%B8%BB%E9%A1%B5)
+[中文](https://github.com/dyd2050/dyd2050/wiki/主页)
